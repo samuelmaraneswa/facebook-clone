@@ -1,0 +1,283 @@
+.single-post{
+  width: 100%;
+  background-color: white;
+  margin-top: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+}
+
+.single-post:last-child{
+  margin-bottom: 20px;
+}
+
+.single-post .header-post{
+  display: flex;
+  background-color: white;
+  padding: 15px;
+  justify-content: center;
+  border-radius: 10px;
+  align-items: center;
+}
+
+.single-post .header-post .header-post-left{
+  background-color: pink;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-right: 10px;
+  border: 3px solid white;
+  outline: 2px solid blue;
+}
+
+.single-post .header-post .header-post-left img{
+  width: 100%;
+} 
+
+.single-post .header-post-middle{
+  flex-grow: 1;
+}
+
+.single-post .header-post-middle p:last-child{
+  color: rgb(128, 128, 128);
+}
+
+.header-post .header-post-right{
+  display: flex;
+}
+
+.header-post .header-post-right i{
+  font-size: 22px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.header-post .header-post-right i:hover{
+  background-color: rgb(232, 232, 232);
+}
+
+.single-post .main-post p{
+  margin-left: 15px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+.single-post .main-post .post-image{
+  width: 100%;
+  height: 635px;
+  background-color: white;
+  overflow: hidden;
+}
+
+.single-post .main-post .post-image img{
+  width: 100%;
+  height: 635px;
+  object-fit: cover;
+}
+
+.footer-post{
+  color: rgb(112, 112, 112);
+}
+
+.footer-post .header-footer{
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+.footer-post .header-footer p{
+  display: inline;
+}
+
+.footer-post .header-footer p:hover{
+  text-decoration: underline;
+}
+
+.footer-post .header-footer .header-footer-left{
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  margin-left: 15px;
+}
+
+.footer-post .header-footer .header-footer-left .emotion-container{
+  width: 20px;
+  height: 20px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid white;
+  margin-left: -8px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.header-footer-left .total-container{
+  margin-left: 10px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emotion-container .tooltip,
+.total-container .tooltip{
+  position: absolute;
+  background-color: rgba(61, 59, 59 , 0.9);
+  color: white;
+  border-radius: 3px;
+  padding: 10px;
+  line-height: 18px;
+  font-size: 14px;
+  bottom: 22px;
+  z-index: 120;
+  width: 130px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+
+.total-container .tooltip{
+  bottom: 19px;
+}
+
+.emotion-container:hover .tooltip,
+.total-container:hover .tooltip{
+  opacity: 1;
+  pointer-events: visible;
+}
+
+.header-footer-left .emotion-container .tooltip p,
+.header-footer-left .total-container .tooltip p,
+.header-footer-right .footer-right-left .tooltip p,
+.header-footer-right .footer-right-right .tooltip p{
+  text-decoration: none;
+  cursor: text;
+  display: block;
+}
+
+.header-footer-left .emotion-container .tooltip .title{
+  display: block;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.footer-post .header-footer .header-footer-left img{
+  width: 100%;
+}
+
+.footer-post .header-footer .header-footer-left img:nth-child(3){
+  margin-right: 5px;
+}
+
+.footer-post .header-footer .header-footer-right{
+  display: flex;
+  margin-right: 10px;
+}
+
+.footer-post .header-footer .header-footer-right > div{
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.header-footer-right .footer-right-left,
+.header-footer-right .footer-right-right{
+  margin-right: 15px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  justify-content: center;
+}
+
+.header-footer-right .footer-right-left .tooltip,
+.header-footer-right .footer-right-right .tooltip{
+  position: absolute;
+  background-color: rgba(61, 59, 59 , 0.9);
+  color: white;
+  border-radius: 3px;
+  padding: 10px;
+  line-height: 18px;
+  font-size: 14px;
+  bottom: 25px;
+  z-index: 120;
+  width: 130px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+
+.header-footer-right .footer-right-left:hover .tooltip,
+.header-footer-right .footer-right-right:hover .tooltip{
+  opacity: 1;
+  pointer-events: visible;
+}
+
+.bottom-footer{
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 15px;
+}
+
+.bottom-footer button{
+  padding: 5px 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  background-color: white;
+  cursor: pointer;
+  color: rgb(112, 112, 112);
+}
+
+.bottom-footer button:hover{
+  background-color: rgb(230, 230, 230);
+}
+
+.bottom-footer i{
+  margin-right: 5px;
+}
+
+.bottom-footer .suka-container{
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.bottom-footer .suka-container .tooltip{
+  position: absolute;
+  width: 310px;
+  background-color: white;
+  padding: 5px;
+  border-radius: 35px;
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+  bottom: 30px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s ease-in-out;
+}
+
+.bottom-footer .suka-container:hover .tooltip{
+  opacity: 1;
+  pointer-events: visible;
+  cursor: pointer;
+}
+
+.bottom-footer .suka-container .tooltip img{
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}

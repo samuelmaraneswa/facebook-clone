@@ -1,0 +1,290 @@
+.main-right{
+  background: rgb(240, 242, 244);
+  --color-secondary: rgb(112, 112, 112);
+  --color-div-hover: rgb(226, 228, 229);
+}
+
+.right-content{
+  background-color: rgb(240, 242, 244);
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 260px;
+  height: 100vh;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  margin-top: 50px;
+  --scroll-thumb-bdrcolor: rgb(240, 242, 244);
+  --scroll-track-bgcolor: rgb(240, 242, 244);
+  --scroll-track-bgcolor-hover: rgb(211, 211, 211);
+}
+
+.main-right .right-content .grup-container{
+  margin-bottom: 55px;
+}
+
+.right-pojok{
+  position: fixed;
+  background-color: rgb(240, 242, 244);
+  margin-left: 258px;
+  width: 16px;
+  height: 100vh;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  z-index: 1;
+}
+
+.right-content::-webkit-scrollbar{
+  width: 12px;
+}
+
+.right-content::-webkit-scrollbar-track{
+  margin-block: .4em;
+  margin-block-end: 3.1em;
+  background-color: var(--scroll-track-bgcolor);
+}
+
+.right-content::-webkit-scrollbar-track:hover{
+  background-color: var(--scroll-track-bgcolor-hover);
+}
+
+.right-content::-webkit-scrollbar-thumb{
+  background: rgb(174, 174, 174);
+  border: 2px solid var(--scroll-thumb-bdrcolor);
+  border-radius: 100vw;
+  cursor: pointer;
+}
+
+.right-content::-webkit-scrollbar-thumb:hover{
+  border: 2px solid var(--scroll-track-bgcolor-hover);
+}
+
+.right-top .sponsor{
+  color: rgb(112, 112, 112);
+  padding: 25px 0 5px 10px;
+}
+
+
+.right-top .right-top-container{
+  display: flex;
+  align-items: center;
+  padding: 10px 10px ;
+  border-radius: 10px;
+}
+
+.right-top .right-top-container:hover{
+  background-color: var(--color-div-hover);
+  cursor: pointer;
+}
+
+.right-top .img-sponsor-container{
+  width: 100px;
+  height: 80px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.right-top .img-sponsor-container img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.right-top-container .sponsor-content{
+  width: 130px;
+  font-size: 16px;
+  font-weight: 550;
+  padding: 10px;
+}
+
+.sponsor-content .sponsor-name{
+  color: rgb(112, 112, 112);
+  font-weight: normal;
+  font-size: 14px;
+}
+
+.birthday-container{
+  padding: 10px;
+}
+
+.birthday-container:hover{
+  background-color: var(--color-div-hover);
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.birthday-container .title{
+  font-size: 18px;
+  font-weight: 550;
+  color: var(--color-secondary);
+  margin-bottom: 10px;
+}
+
+.birthday-container .birthday-content{
+  display: flex;
+  gap: 10px;
+  padding: 5px;
+}
+
+.birthday-content p{
+  margin-top: -2px;
+}
+
+.birthday-content i{
+  font-size: 24px;
+}
+
+.kontak-header{
+  display: flex;
+  justify-content: space-between;
+  margin-left: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+
+.kontak-header-left .title{
+  font-size: 18px;
+  font-weight: 550;
+  color: var(--color-secondary);
+}
+
+.kontak-header .kontak-header-right{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.kontak-header-right i{
+  width: 30px;
+  height: 30px;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.kontak-header-right i:hover{
+  background-color: rgb(214, 214, 214);
+  cursor: pointer;
+}
+
+.kontak-content{
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  border-radius: 8px;
+  margin-right: 5px;
+  margin-left: 2px;
+}
+
+.kontak-content:hover{
+  background-color: rgb(222, 222, 222);
+  cursor: pointer;
+}
+
+.kontak-content .profile-photo-kontak{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  position: relative;
+  overflow: visible;
+  margin-right: 10px;
+}
+
+.kontak-content .profile-photo-kontak img{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.kontak-content p{
+  font-weight: 550;
+}
+
+.kontak-content .profile-photo-kontak .kontak-online{
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  outline: 2px solid white;
+  background-color: green;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+.grup-container{
+  background-color: transparent;
+}
+
+.grup-header{
+  margin: 10px 0 10px 10px;
+}
+
+.grup-header .title{
+  font-size: 18px;
+  font-weight: 550;
+  color: var(--color-secondary);
+}
+
+.grup-content{
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.grup-content:hover{
+  background-color: var(--color-div-hover);
+  cursor: pointer;
+}
+
+.grup-content .profile-photo-grup{
+  position: relative;
+  height: 30px;
+  width: 30px;
+  margin-right: 10px;
+}
+
+.profile-photo-grup .img-satu{
+  position: absolute;
+  top: 10px;
+  z-index: 1;
+}
+
+.profile-photo-grup .img-dua{
+  position: absolute;
+  right: 0;
+}
+
+.profile-photo-grup .img-satu img{
+  height: 20px;
+  width: 20px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.profile-photo-grup .img-dua img{
+  height: 20px;
+  width: 20px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.profile-photo-grup .grup-online{
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  outline: 2px solid white;
+  background-color: green;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+.grup-container .grup-nama{
+  font-weight: 550;
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 73.1 75.1" id="clock">
+  <g style="isolation:isolate">
+    <g id="Layer_2">
+      <g id="Layer_1-2">
+        <circle cx="36.55" cy="38.55" r="36.55" style="fill:#bdc3c7"></circle>
+        <circle cx="36.55" cy="36.55" r="36.55" style="fill:#dcdee0"></circle>
+        <circle cx="36.55" cy="36.55" r="31.34" style="fill:#a3d080"></circle>
+        <path d="M36.55 9.77a31.33 31.33 0 0 1 31.24 29.05c.05-.75.09-1.51.09-2.28a31.34 31.34 0 0 0-62.67 0c0 .77 0 1.53.09 2.28A31.33 31.33 0 0 1 36.55 9.77z" style="fill:#a3d080;opacity:.6;mix-blend-mode:multiply"></path>
+        <path d="M26.14 24.69h3v20.09h-3z" style="fill:#a3d080;opacity:.6;mix-blend-mode:multiply" transform="rotate(-67.82 27.637 34.745)"></path>
+        <path d="M34.16 30.72h26.49v1.77H34.16z" style="fill:#a3d080;opacity:.6;mix-blend-mode:multiply" transform="rotate(-33.33 47.395 31.605)"></path>
+        <circle cx="37.12" cy="38.55" r="4.02" style="fill:#a3d080;opacity:.6;mix-blend-mode:multiply"></circle>
+        <path d="M26.14 22.69h3v20.09h-3z" style="fill:#ecf0f1" transform="rotate(-67.82 27.637 32.736)"></path>
+        <path d="M34.16 28.72h26.49v1.77H34.16z" style="fill:#ecf0f1" transform="rotate(-33.33 47.41 29.607)"></path>
+        <circle cx="37.12" cy="36.55" r="4.02" style="fill:#ecf0f1"></circle>
+      </g>
+    </g>
+  </g>
+</svg>

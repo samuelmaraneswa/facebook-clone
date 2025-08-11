@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64" id="news">
+  <defs>
+    <path id="path-1" d="M.06 64V.04H64V64z"></path>
+  </defs>
+  <g id="Page-1" fill="none" fill-rule="evenodd" stroke="none" stroke-width="1">
+    <g id="news">
+      <g id="Group-3">
+        <mask id="mask-2" fill="#fff">
+          <use xlink:href="#path-1"></use>
+        </mask>
+        <path id="Fill-1" fill="#B85756" d="M64 32c0 17.673-14.327 32-32 32C14.327 64 0 49.673 0 32 0 14.327 14.327 0 32 0c17.673 0 32 14.327 32 32" mask="url(#mask-2)"></path>
+      </g>
+      <path id="Fill-4" fill="#974D4C" d="M48 54H16a4 4 0 0 1-4-4V22v26a4 4 0 0 0 4 4h32a4 4 0 0 0 4-4v2a4 4 0 0 1-4 4"></path>
+      <path id="Fill-5" fill="#DEDECA" d="M52 48a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V20a4 4 0 0 1 4-4h32a4 4 0 0 1 4 4v28"></path>
+      <path id="Fill-6" fill="#974D4C" d="M52 46V20a4 4 0 0 0-4-4H16a4 4 0 0 0-4 4v-2a4 4 0 0 1 4-4h32a4 4 0 0 1 4 4v28"></path>
+      <path id="Fill-7" fill="#B3B2A4" d="M48 50H16a4 4 0 0 1-4-4V20a4 4 0 0 1 4-4h32a4 4 0 0 1 4 4v26a4 4 0 0 1-4 4"></path>
+      <path id="Fill-8" fill="#DEDECA" d="M52 44a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4h32a4 4 0 0 1 4 4v28"></path>
+      <path id="Fill-9" fill="#4C5665" d="M16 36h12V24H16z"></path>
+      <path id="Fill-10" fill="#4C5665" d="M36 28h12v-1H36z"></path>
+      <path id="Fill-11" fill="#4C5665" d="M36 26h12v-1H36z"></path>
+      <path id="Fill-12" fill="#4C5665" d="M32 28h3v-4h-3z"></path>
+      <path id="Fill-13" fill="#4C5665" d="M32 31h16v-1H32z"></path>
+      <path id="Fill-14" fill="#4C5665" d="M32 33h16v-1H32z"></path>
+      <path id="Fill-15" fill="#4C5665" d="M32 35h16v-1H32z"></path>
+      <path id="Fill-16" fill="#4C5665" d="M32 37h16v-1H32z"></path>
+      <path id="Fill-17" fill="#4C5665" d="M35.875 40H48v-1H35.875z"></path>
+      <path id="Fill-18" fill="#4C5665" d="M16 40h12v-1H16z"></path>
+      <path id="Fill-19" fill="#4C5665" d="M16 42h12v-1H16z"></path>
+      <path id="Fill-20" fill="#4C5665" d="M16 44h12v-1H16z"></path>
+      <path id="Fill-21" fill="#4C5665" d="M16 46h12v-1H16z"></path>
+      <path id="Fill-22" fill="#4C5665" d="M32 42h16v-1H32z"></path>
+      <path id="Fill-23" fill="#4C5665" d="M32 44h16v-1H32z"></path>
+      <path id="Fill-24" fill="#4C5665" d="M32 46h16v-1H32z"></path>
+      <path id="Fill-25" fill="#DEDECA" d="M26 28a2 2 0 1 1-3.999.001A2 2 0 0 1 26 28"></path>
+      <path id="Fill-26" fill="#4C5665" d="M16 20h32v-4H16z"></path>
+      <path id="Fill-27" fill="#DEDECA" d="M27 35v-2.414l-.785-.781a1.254 1.254 0 0 0-1.763 0l-.844.839-1.928-1.916a2.509 2.509 0 0 0-3.535 0L17 31.865V35h10"></path>
+    </g>
+  </g>
+</svg>

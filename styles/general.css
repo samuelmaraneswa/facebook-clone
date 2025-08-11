@@ -1,0 +1,79 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  font-family: Roboto, Arial;
+  background-color: rgb(240, 242, 244);
+}
+
+/* MAIN SECTION */
+main{
+  padding-top: 50px;
+  display: flex;
+  overflow-x: hidden;
+}
+
+/* ------MEDIA QUERY------- */
+@media (max-width: 1200px){
+  .main-middle{
+    margin-left: 300px;
+  }
+
+  .header .search{
+    width: 40px;
+  }
+  
+  .header .search-input{
+    display: none;
+  }
+}
+
+@media (max-width: 1150px){
+  .main-middle{
+    margin-left: 270px;
+  }
+
+  .header .middle{
+    margin: 0;
+  }
+}
+
+@media (max-width: 1100px){
+  .main-left{
+    display: none;
+  }
+  
+  .main-middle{
+    margin-left: 130px;
+  }
+
+  .main-right .right-content{
+    width: 300px;
+  }
+
+  .header .search-input{
+    display: none;
+  }
+
+  .header .middle{
+    margin-left: 20px;
+  }
+
+  .header .left .search{
+    width: 40px;
+  }
+}
+
+@media (max-width: 1000px){
+  main .main-right{
+    display: none;
+  }
+}
+
+@media (max-width: 768px){
+  main .main-right{
+    display: none;
+  }
+}

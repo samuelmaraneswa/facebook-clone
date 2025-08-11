@@ -1,0 +1,188 @@
+.header{
+  top: 0;
+  left: 0;
+  right: 0;
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  height: 55px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+  background-color: white;
+}
+.left{
+  width: 300px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+.facebook-logo{
+  width: 40px;
+  margin-left: 20px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+.search{
+  width: 100%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  height: 40px;
+  background-color: #efeded;
+  border-radius: 30px;
+}
+.search-icon{
+  width: 20px;
+  margin-left: 10px;
+}
+.search-input{
+  flex-grow: 1;
+  border: none;
+  background-color: transparent;
+  outline: none;
+  width: 0;
+}
+.middle{
+  display: flex;
+  flex: 1;
+  align-items: center;
+  margin-left: 90px;
+  margin-right: 60px;
+  justify-content: center;
+}
+.middle-wrap{
+  display: flex;
+}
+.middle-container{
+  position: relative;
+  width: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+.middle-container:hover{
+  background-color: rgb(243, 241, 241);
+  cursor: pointer;
+}
+.middle-container img{
+  height: 30px;
+  width: 30px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.active{
+  border-bottom: 2px solid blue;
+  border-radius: 0;
+  height: 55px;
+}
+.middle-container .tooltip{
+  position: absolute;
+  background-color: rgb(61, 59, 59);
+  color: white;
+  border-radius: 3px;
+  padding: 4px;
+  font-size: 14px;
+  bottom: -35px;
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+.middle-container:hover .tooltip{
+  opacity: 1;
+}
+.right{
+  width: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 110px;
+  margin-right: 10px;
+  flex-shrink: 0;
+} 
+.right-container{
+  height: 40px;
+  width: 40px;
+  background-color: rgb(237, 233, 233);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  overflow: visible;
+  margin: 1px;
+  cursor: pointer;
+  position: relative;
+}
+
+.right-container:hover{
+  background-color: rgb(223, 217, 217);
+}
+
+.right-container .current-user{
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.right-container .current-user-arrow{
+  width: 12px;
+  height: 12px;
+  background-color: rgb(240, 242, 244);;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  outline: 2px solid white;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+.right-container .current-user-arrow img{
+  width: 100%;
+  border-radius: 50%;
+}
+
+.right img{
+  height: 20px;
+}
+.right-container .tooltip{
+  position: absolute;
+  background-color: rgb(61, 59, 59);
+  color: white;
+  border-radius: 3px;
+  padding: 4px;
+  font-size: 14px;
+  bottom: -40px;
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+.right-container:hover .tooltip{
+  opacity: 1;
+}
+
+@media (max-width: 1000px){
+  .header .middle{
+    flex: none;
+    width: 400px;
+    margin-right: 0;
+  }
+
+  .header .right{
+    margin-left: 30px;
+  }
+
+  .middle-wrap .middle-container{
+    position: relative;
+    width: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+  }
+}
